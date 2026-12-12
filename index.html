@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bomboro · Quiz André-Pierre Gignac</title>
+<meta name="description" content="20 preguntas sobre André-Pierre Gignac, el 10 de Tigres. ¿Cuánto sabes del Bomboro?">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="styles.css?v=20261211">
+</head>
+<body>
+<div class="stripes" aria-hidden="true"></div>
+<header class="top"><span>TIGRES · UANL</span><span>EL VOLCÁN</span></header>
+<div class="marquee" aria-hidden="true"><div><span>GIGNAC · 10 · BOMBORO · GIGNAC · 10 · BOMBORO · GIGNAC · 10 · BOMBORO · GIGNAC · 10 · BOMBORO · </span><span>GIGNAC · 10 · BOMBORO · GIGNAC · 10 · BOMBORO · GIGNAC · 10 · BOMBORO · GIGNAC · 10 · BOMBORO · </span></div></div>
+
+<main>
+  <section id="intro" class="screen is-on">
+    <p class="kicker">Quiz · 20 preguntas</p>
+    <h1>¿Cuánto sabes de <em>Gignac</em>?</h1>
+    <p class="lead">André-Pierre Gignac, el delantero francés que hizo del Volcán su casa. Cuatro opciones por pregunta, una sola correcta.</p>
+    <button class="btn" id="start">Empezar</button>
+  </section>
+
+  <section id="quiz" class="screen" aria-live="polite">
+    <div class="bar"><i id="fill"></i></div>
+    <p class="count"><span id="num">1</span> / 20 <b id="score">0 pts</b></p>
+    <div class="slot" id="slot"><span>Espacio para imagen</span></div>
+    <h2 id="question"></h2>
+    <div class="opts" id="opts"></div>
+    <p class="fb" id="fb"></p>
+    <button class="btn" id="next" hidden>Siguiente</button>
+  </section>
+
+  <section id="end" class="screen">
+    <p class="kicker">Resultado final</p>
+    <h2 class="big"><span id="final">0</span>/20</h2>
+    <p class="lead" id="verdict"></p>
+    <button class="btn" id="again">Jugar de nuevo</button>
+  </section>
+</main>
+<footer>Sitio de fans · No oficial</footer>
+<script defer src="main.js?v=20261211"></script>
+</body>
+</html>
